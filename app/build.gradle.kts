@@ -13,17 +13,26 @@ android {
         applicationId = "com.khayrummah.fund"
         minSdk = 24
         targetSdk = 35
-        versionCode = 2
-        versionName = "1.1.0"
+        versionCode = 3
+        versionName = "1.2.0"
 
         buildConfigField(
             "String",
             "SHEETS_API_URL",
-            "\"https://script.google.com/macros/s/AKfycbzcwdlGE5vTmVX78Lj4WulT-p56RxdZlDLd2g03l5ZzirRypT9Rs9ROqtqNFf4fRU8WWg/exec\""
+            "\"https://script.google.com/macros/s/AKfycbyeDNIWuXCSz4mUvbByZdNUiu2GCGU1w0tj1ITyBMGoAs_2hQz1sg14Ui0jWK5TPYLVeQ/exec\""
         )
 
-        buildConfigField("String", "AD_IMAGE_URL", "\"PASTE_BANNER_IMAGE_URL_HERE\"")
-        buildConfigField("String", "AD_CLICK_URL", "\"https://khayrummah.org\"")
+        buildConfigField(
+            "String",
+            "AD_IMAGE_URL",
+            "\"PASTE_BANNER_IMAGE_URL_HERE\""
+        )
+
+        buildConfigField(
+            "String",
+            "AD_CLICK_URL",
+            "\"https://khayrummah.org\""
+        )
     }
 
     compileOptions {
@@ -33,7 +42,9 @@ android {
 
     kotlin {
         compilerOptions {
-            jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
+            jvmTarget.set(
+                org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
+            )
         }
     }
 
@@ -55,6 +66,7 @@ dependencies {
     implementation("androidx.compose.material:material-icons-extended")
 
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
+
     implementation("io.coil-kt:coil-compose:2.7.0")
 
     implementation("androidx.core:core-ktx:1.15.0")
