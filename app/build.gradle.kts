@@ -13,19 +13,19 @@ android {
         applicationId = "com.khayrummah.fund"
         minSdk = 24
         targetSdk = 35
-        versionCode = 3
-        versionName = "1.2.0"
+        versionCode = 4
+        versionName = "1.3.0"
 
         buildConfigField(
             "String",
             "SHEETS_API_URL",
-            "\"https://script.google.com/macros/s/AKfycbyeDNIWuXCSz4mUvbByZdNUiu2GCGU1w0tj1ITyBMGoAs_2hQz1sg14Ui0jWK5TPYLVeQ/exec\""
+            "\"https://script.google.com/macros/s/AKfycbyrReRT5HToYwGQmsZsAiKDPfwfidpH-4ld5ZMIbwGEe4H-73qpvyC7ZB5VB788fY5j/exec\""
         )
 
         buildConfigField(
             "String",
             "AD_IMAGE_URL",
-            "\"PASTE_BANNER_IMAGE_URL_HERE\""
+            "\"\""
         )
 
         buildConfigField(
